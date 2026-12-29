@@ -60,4 +60,15 @@ A responsive Student Management System built with React.
 
 ## Author
 
-BSCS Student – Bano Qabil Web Development Course
+## Academic Information
+
+- **Course:** Web Development
+- **Institute:** Bano Qabil
+- **Project:** StudentSpace – Student Management System
+- **Technology:** React.js
+- **Assignment Type:** React.js Practical Assignment
+
+## Developed By
+
+Rabia Abdul Aziz
+
